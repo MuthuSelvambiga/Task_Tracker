@@ -192,7 +192,12 @@ func main() {
 		deleteTask(tasks, id)
 
 	default:
-		fmt.Println("Unknown command. Use: add,list,update,delete")
+		fmt.Println("Usage:")
+		fmt.Println("  add \"task description\"   → Add a new task")
+		fmt.Println("  update <id> <status>      → Update task status (todo/in-progress/done)")
+		fmt.Println("  delete <id>               → Delete a task")
+		fmt.Println("  list                      → List all tasks")
+		fmt.Println("  list <status>             → List tasks by status")
 
 	}
 }
